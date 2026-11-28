@@ -8,7 +8,7 @@ module struct_type;
   } pkt1, pkt2;
 
   initial begin
-    // Assign values to each field of pkt1
+    // Assign values to each field of pkt1 
     pkt1.addr     = 8'h10;
     pkt1.data     = 32'hABCD;
     pkt1.is_write = 1'b1;
