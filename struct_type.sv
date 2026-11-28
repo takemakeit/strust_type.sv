@@ -1,4 +1,4 @@
-module struct_type;
+ module struct_type;
 
   // Declare struct variables directly without typedef
   struct {
